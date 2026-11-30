@@ -1,0 +1,11 @@
+# Données brutes et intermédiaires : régénérées par les scripts
+Oranjia_2026_data_SAP/
+donnees_propres/
+*.sqlite
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.streamlit/secrets.toml
+.DS_Store
